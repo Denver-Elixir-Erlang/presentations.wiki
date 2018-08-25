@@ -12,5 +12,5 @@
 * Keynote:
 
 # 10 September 2018
-* Beginner's Track:
-* Keynote:
+* Beginner's Track: Geoff Smith
+* Keynote: ???
