@@ -3,4 +3,5 @@
 * NIFs
 * Designing a distributed application
 * Tooling: Editors
-* CI
+* Testing: CI
+* Testing: Unit tests (eUnit and exUnit)
