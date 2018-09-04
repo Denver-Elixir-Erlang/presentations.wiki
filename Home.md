@@ -1,2 +1,2 @@
-- [Speaker Schedule]
-- [Topic Schedule]
+- [Speaker Schedule](Speaker-Schedule)
+- [Topics for Discussion](Topics-for-Discussion)
