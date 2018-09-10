@@ -13,4 +13,4 @@
 
 # 10 September 2018
 * Beginner's Track: Geoff Smith
-* Keynote: ???
+* Keynote: Tristan Sloughter - rebar3
