@@ -8,7 +8,7 @@
 * Keynote:
 
 # 1 October 2018
-* Beginner's Track:
+* Beginner's Track: Mark Stang
 * Keynote:
 
 # 10 September 2018
